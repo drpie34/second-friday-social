@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17223B">
+<title>Second Friday Social</title>
+<style>
+  :root {
+    --night: #17223B;
+    --cream: #F3E7CF;
+    --coral: #E4572E;
+    --gold: #EDB03D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--night); -webkit-text-size-adjust: 100%; }
+  body {
+    color: var(--cream);
+    font-family: Futura, "Avenir Next", "Century Gothic", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.45;
+  }
+  main { max-width: 500px; margin: 0 auto; padding: 0 0 48px; text-align: center; }
+  .hero { display: block; width: 100%; height: auto; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  .pad { padding: 0 28px; }
+  .when {
+    margin-top: 6px;
+    color: var(--gold); font-size: 13px; font-weight: 500; letter-spacing: .17em; text-transform: uppercase;
+  }
+  .where { margin-top: 6px; font-size: 26px; font-weight: 700; line-height: 1.15; }
+  .hosts { margin-top: 2px; font-size: 14px; opacity: .8; }
+
+  .actions { margin-top: 30px; display: grid; gap: 12px; }
+  .actions h2 {
+    font-size: 11px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
+    padding-bottom: 10px; border-bottom: 2px solid var(--cream); margin-bottom: 6px; text-align: left;
+  }
+  .btn {
+    display: block; padding: 16px 18px; border-radius: 6px;
+    font-size: 17px; font-weight: 700; text-decoration: none;
+    color: var(--night); background: var(--gold);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn.alt { background: var(--cream); }
+  .btn:active { transform: translateY(1px); }
+  .btn:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+  .hint { font-size: 13px; opacity: .75; }
+
+  .note { margin-top: 34px; font-size: 15px; }
+  .note strong { display: block; font-weight: 700; }
+  .fine {
+    margin-top: 10px;
+    color: var(--coral); font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase;
+  }
+
+  .dates { margin-top: 38px; }
+  .dates-label {
+    display: flex; justify-content: space-between;
+    font-size: 11px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase;
+    padding-bottom: 10px; border-bottom: 2px solid var(--cream);
+  }
+  .dates ol { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 14px; padding-top: 14px; }
+  .dates li span {
+    display: block; font-size: 10px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; opacity: .72;
+  }
+  .dates li b { display: block; font-size: 21px; font-weight: 700; line-height: 1.15; }
+  .dates li.next, .dates li.next span { color: var(--gold); opacity: 1; }
+</style>
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Second Friday Social</h1>
+    <img class="hero" src="hero.png" width="1000" height="972" alt="Two cocktail glasses clinking in front of a low orange sun, above the words Second Friday Social">
+
+    <div class="pad">
+      <p class="when">Every month &nbsp;·&nbsp; 5:30 PM</p>
+      <p class="where">700 Madison Ave SE</p>
+      <p class="hosts">Hosted by Jon &amp; Melinda</p>
+
+      <div class="actions">
+        <h2>Add to your calendar</h2>
+        <a class="btn" href="second-friday-social.ics">Apple or Outlook</a>
+        <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Second%20Friday%20Social&amp;dates=20261211T173000%2F20261211T203000&amp;ctz=America%2FDetroit&amp;recur=RRULE%3AFREQ%3DMONTHLY%3BBYDAY%3D2FR&amp;location=700%20Madison%20Ave%20SE&amp;details=Hosted%20by%20Jon%20%26%20Melinda.%20No%20RSVP%20%E2%80%94%20just%20drop%20in.%20Drinks%20%26%20light%20bites%20provided%2C%20or%20bring%20a%20favorite%20to%20share.%20Partners%20%26%20friends%20welcome%20%28adults%20only%29." target="_blank" rel="noopener">Google Calendar</a>
+        <p class="hint">Adds one event that repeats on the second Friday of every month.</p>
+      </div>
+
+      <p class="note"><strong>No RSVP — just drop in.</strong> Drinks &amp; light bites provided, or bring a favorite to share.</p>
+      <p class="fine">Partners &amp; friends welcome · Adults-only</p>
+
+      <section class="dates" aria-label="Upcoming dates">
+        <div class="dates-label"><span>Save the dates</span><span>Dec 2026 – Dec 2027</span></div>
+        <ol>
+          <li class="next"><span>Dec</span><b>11</b></li>
+          <li><span>Jan</span><b>8</b></li>
+          <li><span>Feb</span><b>12</b></li>
+          <li><span>Mar</span><b>12</b></li>
+          <li><span>Apr</span><b>9</b></li>
+          <li><span>May</span><b>14</b></li>
+          <li><span>Jun</span><b>11</b></li>
+          <li><span>Jul</span><b>9</b></li>
+          <li><span>Aug</span><b>13</b></li>
+          <li><span>Sep</span><b>10</b></li>
+          <li><span>Oct</span><b>8</b></li>
+          <li><span>Nov</span><b>12</b></li>
+          <li><span>Dec</span><b>10</b></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
